@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "organization": "MildTomato",
+  "date": "December 2026",
+  "abstract": "Build animated, screen-recordable marketing video scenes for a Supabase Studio feature: confirm story beats from the launch post, render the feature's real components with fake data in a dev-only scene route, time everything to a beat grid with synthesised clicks and a music edit, and export a 1080p60 MP4.",
+  "author": "MildTomato"
+}
