@@ -56,6 +56,28 @@ tone, language and grammar, formatting, structure, and verification.
 - **Execution** - Gaps, structure, tone, clarity, consistency
 - **Verification** - Accuracy, self-review, link checks
 
+### feature-video-scenes
+
+Build animated, screen-recordable marketing video scenes for a Supabase Studio
+feature. Starts from the launch post, confirms the story beats, renders the
+feature's real components with fake data in a dev-only scene route, and times
+everything to a beat grid with synthesised clicks and a music edit. Ends with a
+1080p60 MP4 export.
+
+**Use when:**
+
+- Making a launch video, demo, promo or clip for a Studio feature
+- Showing a feature's real components in the browser for marketing
+
+**Covers:**
+
+- **Story** - Beats from the launch post, very little on-screen text
+- **Scene** - Real components, fake data, 16:9 dark stage, keyboard controls
+- **Motion and type** - Centre-line type, stepped decodes, select then open then
+  zoom
+- **Sound** - Synthesised key clicks, music edited to land on downbeats
+- **Export** - Headless capture lined up with an offline-rendered mix
+
 ### supabase-environments
 
 **Internal Supabase development guide** for implementing the Supabase CLI
@@ -96,6 +118,7 @@ _Note: This skill is for Supabase internal development use._
 # Install a specific skill
 npx skills add MildTomato/agent-skills --skill cli-guidelines
 npx skills add MildTomato/agent-skills --skill docs-writer
+npx skills add MildTomato/agent-skills --skill feature-video-scenes
 npx skills add MildTomato/agent-skills --skill supabase-environments
 
 # Install all skills
