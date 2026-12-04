@@ -1,10 +1,10 @@
 ---
 name: feature-video-scenes
+description: Build animated, screen-recordable marketing video scenes for a Supabase Studio feature. Reads a reference (launch blog post, brief), confirms the story beats with the user, finds the feature's real UI components, renders them with fake data in a local dev-only scene page, and turns them into a dark, 16:9, beat-timed story with type and sound. Use when asked to make a video, demo, promo, launch clip, or "scene" for a feature, or to "find the components and show them in the browser" for marketing.
 license: MIT
 metadata:
   author: MildTomato
   version: '1.0.0'
-description: Build animated, screen-recordable marketing video scenes for a Supabase Studio feature. Reads a reference (launch blog post, brief), confirms the story beats with the user, finds the feature's real UI components, renders them with fake data in a local dev-only scene page, and turns them into a dark, 16:9, beat-timed story with type and sound. Use when asked to make a video, demo, promo, launch clip, or "scene" for a feature, or to "find the components and show them in the browser" for marketing.
 ---
 
 # Feature video scenes
